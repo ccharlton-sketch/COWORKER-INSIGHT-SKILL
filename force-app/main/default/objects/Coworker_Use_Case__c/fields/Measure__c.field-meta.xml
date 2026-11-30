@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Measure__c</fullName>
+    <description>How success is measured. Coworker Insights computes the actual from session traces and CRM records.</description>
+    <label>Outcome Measure</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Hours returned</fullName>
+                <default>true</default>
+                <label>Hours returned</label>
+            </value>
+            <value>
+                <fullName>Requests</fullName>
+                <default>false</default>
+                <label>Requests</label>
+            </value>
+            <value>
+                <fullName>Active users</fullName>
+                <default>false</default>
+                <label>Active users</label>
+            </value>
+            <value>
+                <fullName>Follow-through rate</fullName>
+                <default>false</default>
+                <label>Follow-through rate</label>
+            </value>
+            <value>
+                <fullName>Opportunities advanced</fullName>
+                <default>false</default>
+                <label>Opportunities advanced</label>
+            </value>
+            <value>
+                <fullName>Pipeline advanced</fullName>
+                <default>false</default>
+                <label>Pipeline advanced</label>
+            </value>
+            <value>
+                <fullName>Cases closed</fullName>
+                <default>false</default>
+                <label>Cases closed</label>
+            </value>
+            <value>
+                <fullName>Meetings logged</fullName>
+                <default>false</default>
+                <label>Meetings logged</label>
+            </value>
+            <value>
+                <fullName>Struggle rate</fullName>
+                <default>false</default>
+                <label>Struggle rate</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

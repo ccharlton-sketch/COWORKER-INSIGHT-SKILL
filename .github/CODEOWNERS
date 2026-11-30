@@ -1,0 +1,19 @@
+# CODEOWNERS: GitHub asks these owners to review pull requests that touch matching paths.
+# Replace @sanket-kumar_sfemu with your GitHub user or team (for example @acme/agentforce-team)
+# before pushing. Later rules override earlier ones.
+
+*                                                   @sanket-kumar_sfemu
+
+# Salesforce metadata (Apex, objects, permissions, app)
+/force-app/main/default/classes/                    @sanket-kumar_sfemu
+/force-app/main/default/objects/                    @sanket-kumar_sfemu
+/force-app/main/default/permissionsets/             @sanket-kumar_sfemu
+/force-app/main/default/customPermissions/          @sanket-kumar_sfemu
+/force-app/main/default/applications/               @sanket-kumar_sfemu
+/force-app/main/default/staticresources/            @sanket-kumar_sfemu
+
+# React UI Bundle
+/force-app/main/default/uiBundles/Coworker_Insights/ @sanket-kumar_sfemu
+
+# Coworker Insights skill
+/skill/                                             @sanket-kumar_sfemu

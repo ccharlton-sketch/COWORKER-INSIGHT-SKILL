@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Net_Minutes__c</fullName>
+    <description>Minutes without Coworker minus minutes with Coworker. Can be negative.</description>
+    <externalId>false</externalId>
+    <formula>BLANKVALUE(Minutes_Without__c, 0) - BLANKVALUE(Minutes_With__c, 0)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Net Minutes Saved</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>1</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

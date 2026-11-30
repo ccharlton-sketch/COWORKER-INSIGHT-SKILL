@@ -1,0 +1,11 @@
+# Files the Salesforce deploy should skip
+package.xml
+**/jsconfig.json
+**/.eslintrc.json
+**/__tests__/**
+**/node_modules/**
+**/tsconfig.tsbuildinfo
+**/.vite/**
+**/coverage/**
+**/test-results/**
+**/playwright-report/**

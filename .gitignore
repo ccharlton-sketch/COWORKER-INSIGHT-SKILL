@@ -1,0 +1,20 @@
+# Salesforce
+.sf/
+.sfdx/
+.localdevserver/
+deploy-options.json
+
+# Node / UI Bundle build output (dist/ is committed on purpose so the bundle deploys without a build)
+node_modules/
+*.tsbuildinfo
+coverage/
+test-results/
+playwright-report/
+.vite/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomPermission xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Allows viewing Coworker conversation content in Coworker Insights: reply text, delegation requests, search terms, read-result previews and values written to records.</description>
+    <isLicensed>false</isLicensed>
+    <label>Coworker Insights: view conversation content</label>
+</CustomPermission>

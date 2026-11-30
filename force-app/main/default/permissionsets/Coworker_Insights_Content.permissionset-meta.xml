@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customPermissions>
+        <enabled>true</enabled>
+        <name>Coworker_Insights_Content</name>
+    </customPermissions>
+    <description>Adds conversation content (Coworker replies, requests, search terms, result previews and written values) to Coworker Insights. Assign together with the Coworker Insights permission set, only to people allowed to read Coworker conversations.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Coworker Insights - Conversation Content</label>
+</PermissionSet>

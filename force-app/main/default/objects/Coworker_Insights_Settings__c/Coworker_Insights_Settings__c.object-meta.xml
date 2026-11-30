@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customSettingsType>Hierarchy</customSettingsType>
+    <description>Org-wide settings for Coworker Insights: credit rate card, email digest and who counts as having Coworker access. Edited from the dashboard Settings page by holders of the Coworker Insights - Value Baselines permission set.</description>
+    <enableFeeds>false</enableFeeds>
+    <label>Coworker Insights Settings</label>
+    <visibility>Public</visibility>
+</CustomObject>

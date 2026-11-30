@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UIBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Business value and adoption dashboard for Coworker (Search Agent): 20 KPIs covering skills run, agent delegation, read queries, top requests, actions, ease score and struggle hotspots. Read-only, live from Data Cloud session traces.</description>
+    <isActive>true</isActive>
+    <masterLabel>Coworker Insights</masterLabel>
+    <target>CustomApplication</target>
+    <version>1</version>
+</UIBundle>
