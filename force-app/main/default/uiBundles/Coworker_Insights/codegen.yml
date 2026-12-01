@@ -3,10 +3,8 @@ documents: 'src/**/*.{graphql,ts,tsx}'
 generates:
   src/api/graphql-operations-types.ts:
     plugins:
-      - 'graphql-codegen-typescript-operation-types'
       - 'typescript-operations'
     config:
-      onlyOperationTypes: true
       skipTypename: true
       preResolveTypes: true
       scalars:
