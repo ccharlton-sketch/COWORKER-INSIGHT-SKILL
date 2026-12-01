@@ -43,7 +43,7 @@
     "@graphql-codegen/typescript": "^5.0.6",
     "@graphql-codegen/typescript-operations": "^5.0.6",
     "@graphql-eslint/eslint-plugin": "^4.1.0",
-    "@graphql-tools/utils": "^11.0.0",
+    "@graphql-tools/utils": "^12.0.2",
     "@playwright/test": "^1.49.0",
     "@salesforce/graphiti": "^12.13.0",
     "@salesforce/vite-plugin-ui-bundle": "^12.13.0",
@@ -73,6 +73,6 @@
   },
   "overrides": {
     "lodash": "^4.18.1",
-    "undici": "^7.28.0"
+    "undici": "^7.30.2"
   }
 }
